@@ -23,9 +23,9 @@ Here, you will find redirection links to :
 * [Internal Pôle Mécanique seminars](https://polemecanique.github.io/internal_seminars/),
 <!-- * **NEW** [Mechanics Day](https://polemecanique.github.io/Mechanics_day/)  -->
 * [Computational Mechanics @ IPP](https://src.koda.cnrs.fr/martin.genet/computational-mechanics-at-ipp/-/blob/main/README.md#upcoming-presentations),
-* [Biomechanics @ IPP](https://polemecanique.github.io/biomechanics_seminar/). 
+* [Biomechanics @ IPP](https://polemecanique.github.io/biomechanics_seminar/),
 * [[[Archived]]{.warning} Solid Mechanics Lab seminars](https://polemecanique.github.io/lms-meca-seminars/),
-* [[[Archived]]{.warning} ENSTA, Palaiseau seminars](https://polemecanique.github.io/UME-meca-seminars/),
+* [[[Archived]]{.warning} ENSTA, Palaiseau seminars](https://polemecanique.github.io/UME-meca-seminars/).
 
 ![](Resources/Images/PoleMeca.jpg)
 
