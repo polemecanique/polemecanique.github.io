@@ -29,3 +29,7 @@ a:link {
   .navbar-logo {
     max-height: 50px;
   }
+
+  .warning {
+  color: #FE5000; /* Text color */
+}
